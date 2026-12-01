@@ -7,6 +7,12 @@ Punkty: A=4, K=3, D=2, W=1 (PC). Z fitem doliczamy za krótkości: renons 3, sin
 3. Kolor uzgodniony = kolor podniesiony przez partnera. Po uzgodnieniu starszego nie szukamy innego miana.
 4. Znaczenia odzywek nie zależą od stanu zapisu - zapis zmienia tylko decyzję "pas czy dalej" (patrz Taktyka).
 
+## Styl pary - ustalacie go sami
+- Ten plik to punkt wyjścia, nie nakaz. **O stylu gry pary EW decyduje para EW** - nie gracz S, nie N i nie prowadzący stół. Jak śmiało blokować, jak drogo bronić, jak lekko otwierać i wchodzić - to wasza wspólna decyzja i wasze wspólne konsekwencje w zapisie.
+- Uzgodnienia zapisujcie w pliku `uzgodnienia-EW.md` (obok tego pliku). Każde z was może dopisać propozycję; obowiązuje to, na co zgodziło się oboje (dopisz "zgoda W" / "zgoda E"). Wpis ma pierwszeństwo przed resztą tego pliku.
+- Zmieniać wolno **tylko między rozdaniami** (najlepiej między robrami, po przejrzeniu wyników) i tylko zasady ogólne. Ani słowa o kartach z trwającego rozdania - to byłaby niedozwolona informacja.
+- Uzgodnienia są jawne, jak przy prawdziwym stole: przeciwnicy mogą je przeczytać.
+
 ## Otwarcia
 - **1♣/1♦**: 12-21 PC, od 3 kart. 4-4 w młodszych: 1♦; 3-3: 1♣; 5-5: wyższy kolor.
 - **1♥/1♠**: 12-21 PC, od 5 kart. 5-5: wyższy. Na 3./4. ręce wolno od 10 PC z dobrym kolorem.
