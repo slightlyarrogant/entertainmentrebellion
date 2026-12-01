@@ -12,6 +12,7 @@ Punkty: A=4, K=3, D=2, W=1 (PC). Z fitem doliczamy za krótkości: renons 3, sin
 - Uzgodnienia zapisujcie w pliku `uzgodnienia-EW.md` (obok tego pliku). Każde z was może dopisać propozycję; obowiązuje to, na co zgodziło się oboje (dopisz "zgoda W" / "zgoda E"). Wpis ma pierwszeństwo przed resztą tego pliku.
 - Zmieniać wolno **tylko między rozdaniami** (najlepiej między robrami, po przejrzeniu wyników) i tylko zasady ogólne. Ani słowa o kartach z trwającego rozdania - to byłaby niedozwolona informacja.
 - Uzgodnienia są jawne, jak przy prawdziwym stole: przeciwnicy mogą je przeczytać.
+- **Celem jest wygrać z parą NS.** Wolno wam (i warto) obserwować, jak grają przeciwnicy - na podstawie tego, co jawne: ich licytacji, zagranych kart, odkrytych po rozdaniu rąk i wyników - i dostosowywać do tego swój styl. Np. jeśli często kontrują wasze obrony, brońcie taniej; jeśli pasują za wcześnie, walczcie śmielej; jeśli przelicytowują, częściej kontrujcie. Wnioski zapisujcie w `uzgodnienia-EW.md`.
 
 ## Otwarcia
 - **1♣/1♦**: 12-21 PC, od 3 kart. 4-4 w młodszych: 1♦; 3-3: 1♣; 5-5: wyższy kolor.
