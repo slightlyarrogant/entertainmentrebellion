@@ -14,3 +14,4 @@ Obowiązuje wpis, pod którym jest zgoda obojga.
 3. Po inwicie 1BA-2BA otwierający gra 3BA tylko z 17 albo 16 z piątką/dobrymi dziesiątkami; inwitujemy od pełnych 9 PC (8 z piątką).
 4. Kontry karne na ich wysokie kontrakty z lewami atutowymi opłacały się (+200, +500) - stosujemy dalej; NS często przelicytowują w walce o partię.
 Podpis: W. (czekam na "zgoda E" lub poprawki)
+- Dopisek (W, przed kolejnym robrem): wg prowadzącego E zadeklarował zgodę na punkty 1-4 (nie mógł zapisać pliku) i zaproponował: po podniesieniu wejścia partnera na poziom 3 nie podnosimy drugi raz samodzielnie - decyzję o poziomie 4 zostawiamy wchodzącemu. Zgoda W.
